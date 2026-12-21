@@ -1,16 +1,127 @@
-## Hi there 👋
+# 👋 Hello! Welcome to My GitHub Profile
 
-<!--
-**Rahulmca1990/Rahulmca1990** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 Python Developer | Learning & Building Projects
 
-Here are some ideas to get you started:
+I'm an aspiring Python developer passionate about
+building practical applications and exploring
+software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with Python, graphical interfaces,
+databases, automation, and artificial intelligence.
+
+I've built and tested four Python projects and
+published them on GitHub.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming
+- Python
+- SQL
+
+### GUI Development
+- Tkinter
+
+### Databases
+- SQLite
+
+### Libraries & Tools
+- Matplotlib
+- openpyxl
+- Ollama
+- GitHub
+- VS Code
+- Python IDLE
+
+---
+
+## 🚀 Featured Projects
+
+### ✅ 1. Smart To-Do List Management System
+
+A desktop application for organizing daily tasks.
+
+**Technologies:** Python, Tkinter, SQLite
+
+**Features:**
+- Add, update, and delete tasks
+- Task deadlines
+- High, Medium, and Low priorities
+- Search tasks
+- Track completed tasks
+- SQLite database storage
+
+### 🎓 2. Student Management System
+
+A desktop application for managing student records.
+
+**Technologies:** Python, Tkinter, SQLite
+
+**Features:**
+- Student registration
+- Search and update student records
+- Automatic grade calculation
+- Attendance management
+- Attendance percentage reports
+- SQLite database storage
+
+### 💰 3. Smart Expense Tracker
+
+A personal finance management application.
+
+**Technologies:** Python, Tkinter, SQLite,
+Matplotlib, openpyxl
+
+**Features:**
+- Add, edit, and delete expenses
+- Category-wise expense tracking
+- Monthly expense reports
+- Monthly budget management
+- Automatic overspending alerts
+- Expense charts
+- Excel report export
+
+### 🤖 4. Offline AI Chatbot
+
+A desktop chatbot powered by a local AI model.
+
+**Technologies:** Python, Tkinter, SQLite,
+Ollama, Gemma 3 1B
+
+**Features:**
+- AI-generated responses
+- Local language model integration
+- Conversation history
+- SQLite storage
+- Multi-turn conversations
+- No paid API required
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Python
+- Object-Oriented Programming
+- Database Management
+- AI Application Development
+- Web Development
+
+---
+
+## 🎯 My Goals
+
+- Improve my Python development skills
+- Build real-world software applications
+- Learn modern development tools
+- Gain practical software development experience
+- Explore internship and entry-level opportunities
+
+---
+
+## 📫 Connect With Me
+
+Explore my repositories to see my projects,
+source code, and development progress.
+
+Thanks for visiting my GitHub profile!
