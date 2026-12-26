@@ -97,6 +97,16 @@ Ollama, Gemma 3 1B
 - Multi-turn conversations
 - No paid API required
 
+### 5. Developed a Python-based Inventory and Billing Management System using Tkinter and SQLite.
+
+Features:
+- Add, update, delete, and search products
+- Inventory and stock management
+- Customer billing and invoice generation
+- Automatic stock updates after sales
+- Discount and tax calculations
+- Sales history and reports
+- CSV export functionality
 ---
 
 ## 📚 Currently Learning
