@@ -111,17 +111,18 @@ Features:
 
 ### 6. AI Resume Analyzer (Python Tkinter + NLP)
 
-✅ Features
-📄 Upload resumes in PDF, DOCX, or TXT format.
-🔍 Extract resume text automatically.
-💼 Enter a job description.
-🧠 Analyze resume and job-description similarity.
-📊 Calculate a resume match score.
-✅ Identify matching skills and keywords.
-❌ Identify missing keywords.
-💡 Generate resume improvement suggestions.
-📁 Export analysis reports.
-🖥️ Use a Tkinter graphical interface.
+Features:
+- Upload resumes in PDF, DOCX, or TXT format.
+- Extract resume text automatically.
+- Enter a job description.
+- Analyze resume and job-description similarity.
+- Calculate a resume match score.
+- Identify matching skills and keywords.
+- Identify missing keywords.
+- Generate resume improvement suggestions.
+- Export analysis reports.
+- Use a Tkinter graphical interface.
+
 
 ## 📚 Currently Learning
 
